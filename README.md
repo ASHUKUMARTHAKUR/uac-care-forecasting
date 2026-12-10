@@ -8,3 +8,6 @@ End-to-end time-series and machine learning forecasting pipeline and interactive
 - `scripts/03_train_and_evaluate.py`: Trains and evaluates 6 models (Naive Persistence, 7-Day Moving Average, SARIMA, Holt-Winters Exponential Smoothing, Random Forest, Gradient Boosting) using strict chronological splits, walk-forward validation, and custom HHS KPIs.
 - `scripts/04_generate_reports.py`: Generates the Technical Research Report and Executive Summary PDFs in `docs/`.
 - `app.py`: Interactive Streamlit dashboard featuring horizon controls, model toggles, 95% confidence intervals, and scenario comparisons.
+
+## Live Dashboard
+- **Streamlit App:** https://uac-care-forecasting-4wehpdlsgw7ttbknv3cjf2.streamlit.app
